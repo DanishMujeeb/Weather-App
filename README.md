@@ -1,4 +1,4 @@
-This was a personal project where I create a weather app. The app allows a user to enter in a city to see the weather in that city for today and the next 2 days. 
+This weather application allows users to enter in a city to see the weather in that city for today and the next 2 days. 
 
 The below steps can be followed to run the program
 
